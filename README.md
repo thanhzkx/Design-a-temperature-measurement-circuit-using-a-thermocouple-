@@ -41,9 +41,6 @@ The project includes circuit simulation, schematic design, and PCB development u
 | :---: | :---: |
 | ![Top](assets/images/pcb-3d-top.png) | ![Bottom](assets/images/pcb-3d-bottom.png) |
 
-### Circuit Simulation
-
-![Multisim](assets/images/simulation.png)
 
 ## Tools
 
@@ -63,5 +60,5 @@ The project includes circuit simulation, schematic design, and PCB development u
 ---
 
 <p align="center">
-  Ho Chi Minh City University of Technology (HCMUT)
+  Nguyen Minh Thanh
 </p>
